@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@father-bot](https://github.com/father-bot) in [father-bot/chatgpt_telegram_bot](https://github.com/father-bot/chatgpt_telegram_bot).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/karfly/chatgpt_telegram_bot/main/static/header.png" align="center" style="width: 100%" />
